@@ -1,5 +1,4 @@
 using System.IO;
-using System.Windows.Markup;
 
 namespace Prism.Modularity
 {
@@ -20,7 +19,6 @@ namespace Prism.Modularity
     /// </list>
     /// The <see cref="ModuleCatalog"/> also serves as a baseclass for more specialized Catalogs .
     /// </summary>
-    [ContentProperty("Items")]
     public class ModuleCatalog : ModuleCatalogBase, IModuleGroupsCatalog
     {
         /// <summary>

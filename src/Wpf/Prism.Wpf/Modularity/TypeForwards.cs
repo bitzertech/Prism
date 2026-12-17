@@ -15,3 +15,6 @@ using System.Runtime.CompilerServices;
 [assembly: TypeForwardedTo(typeof(Prism.Modularity.AssemblyResolver))]
 [assembly: TypeForwardedTo(typeof(Prism.Modularity.IAssemblyResolver))]
 [assembly: TypeForwardedTo(typeof(Prism.Modularity.ModuleAttribute))]
+[assembly: TypeForwardedTo(typeof(Prism.Modularity.ModuleCatalog))]
+[assembly: TypeForwardedTo(typeof(Prism.Modularity.DirectoryModuleCatalog))]
+[assembly: TypeForwardedTo(typeof(System.Collections.ObjectModel.CollectionExtensions))]

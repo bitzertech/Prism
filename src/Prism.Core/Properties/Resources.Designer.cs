@@ -328,5 +328,23 @@ namespace Prism.Properties {
                 return ResourceManager.GetString("ValueMustBeOfTypeModuleInfo", resourceCulture);
             }
         }
+
+        /// <summary>
+        ///   Looks up a localized string similar to Directory {0} was not found..
+        /// </summary>
+        internal static string DirectoryNotFound {
+            get {
+                return ResourceManager.GetString("DirectoryNotFound", resourceCulture);
+            }
+        }
+
+        /// <summary>
+        ///   Looks up a localized string similar to The ModulePath cannot contain a null value or be empty.
+        /// </summary>
+        internal static string ModulePathCannotBeNullOrEmpty {
+            get {
+                return ResourceManager.GetString("ModulePathCannotBeNullOrEmpty", resourceCulture);
+            }
+        }
     }
 }
