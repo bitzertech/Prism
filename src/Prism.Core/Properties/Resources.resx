@@ -194,4 +194,23 @@ Error was: {1}.</value>
   <data name="TypeWithKeyNotRegistered" xml:space="preserve">
     <value>No BehaviorType with key '{0}' was registered.</value>
   </data>
+
+  <data name="FailedToGetType" xml:space="preserve">
+    <value>Unable to retrieve the module type {0} from the loaded assemblies.  You may need to specify a more fully-qualified type name.</value>
+  </data>
+  <data name="InvalidArgumentAssemblyUri" xml:space="preserve">
+    <value>The argument must be a valid absolute Uri to an assembly file.</value>
+  </data>
+  <data name="ModuleNotFound" xml:space="preserve">
+    <value>Module {0} was not found in the catalog.</value>
+  </data>
+  <data name="MustBeModuleGroupCatalog" xml:space="preserve">
+    <value>The ModuleCatalog must implement IModuleGroupCatalog to add groups</value>
+  </data>
+  <data name="NoRetrieverCanRetrieveModule" xml:space="preserve">
+    <value>There is currently no moduleTypeLoader in the ModuleManager that can retrieve the specified module.</value>
+  </data>
+  <data name="ValueMustBeOfTypeModuleInfo" xml:space="preserve">
+    <value>The value must be of type ModuleInfo.</value>
+  </data>
 </root>

@@ -47,7 +47,11 @@ namespace Prism.Modularity
             _modules.Add(item);
         }
 
-        internal void UpdateModulesRef()
+        /// <summary>
+        /// Applies the <see cref="Ref"/> of this group to all of its modules.
+        /// </summary>
+        /// <remarks>Public (was internal) because <c>XamlModuleCatalog</c> in Prism.Wpf now lives in another assembly.</remarks>
+        public void UpdateModulesRef()
         {
             foreach (var module in _modules)
             {

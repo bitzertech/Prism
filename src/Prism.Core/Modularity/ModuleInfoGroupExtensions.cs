@@ -28,7 +28,8 @@ namespace Prism.Modularity
                 throw new ArgumentNullException(nameof(moduleInfoGroup));
 
             ModuleInfo moduleInfo = new ModuleInfo(moduleName, moduleType.AssemblyQualifiedName);
-            moduleInfo.DependsOn.AddRange(dependsOn);
+            foreach (var dependency in dependsOn)
+                moduleInfo.DependsOn.Add(dependency);
             moduleInfoGroup.Add(moduleInfo);
             return moduleInfoGroup;
         }
